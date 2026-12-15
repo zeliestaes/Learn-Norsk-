@@ -43,3 +43,7 @@ p { margin: 0 0 .6em; } small, .muted { color: var(--ink-soft); }
 .boat-tabs .chip { white-space: nowrap; }
 
 .no2 { font-weight: 700; } .no2 .pron { font-weight: 800; font-size: .92rem; }
+.photo-card { padding: 12px; }
+.photo { display: block; width: 100%; max-height: 340px; object-fit: cover; border-radius: 12px; }
+.photo-empty { text-align: center; padding: 8px 12px 0; }
+.photo-card .row { justify-content: center; }

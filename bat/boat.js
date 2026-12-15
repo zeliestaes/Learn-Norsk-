@@ -176,10 +176,38 @@ function render(app, data) {
       h('button', { class: 'btn ghost small', onclick: stopQuiz }, 'Arrêter'));
   }
 
+  // ----- Photo du bateau (gardée sur l'appareil, jamais envoyée) -----
+  const KEY = 'bat-photo';
+  const photoBox = h('div', { class: 'card photo-card' });
+  const file = h('input', { type: 'file', accept: 'image/*', style: { display: 'none' } });
+  function drawPhoto() {
+    let src = null;
+    try { src = localStorage.getItem(KEY); } catch { /* ignoré */ }
+    photoBox.replaceChildren(
+      src ? h('img', { class: 'photo', src, alt: 'Photo du bateau' }) : h('div', { class: 'photo-empty' }, h('div', { style: { fontSize: '2.2rem' } }, '📷'), h('p', { class: 'muted' }, 'Ajoute une photo du bateau pour la garder sous les yeux avec le schéma.')),
+      h('div', { class: 'row', style: { marginTop: '10px' } },
+        h('button', { class: 'btn secondary small', onclick: () => file.click() }, src ? 'Changer la photo' : 'Ajouter une photo'),
+        src ? h('button', { class: 'btn ghost small', onclick: () => { try { localStorage.removeItem(KEY); } catch { /* ignoré */ } drawPhoto(); } }, 'Retirer') : null));
+  }
+  file.addEventListener('change', () => {
+    const f = file.files[0]; if (!f) return;
+    const img = new Image(), url = URL.createObjectURL(f);
+    img.onload = () => {
+      const k = Math.min(1, 1200 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url);
+      try { localStorage.setItem(KEY, c.toDataURL('image/jpeg', 0.82)); } catch { alert('Photo trop lourde pour être gardée.'); }
+      file.value = ''; drawPhoto();
+    };
+    img.src = url;
+  });
+
   app.replaceChildren(h('div', { class: 'screen' },
     h('h1', { style: { marginBottom: '4px' } }, '⚓ Båt'),
     h('p', { class: 'muted', style: { marginBottom: '12px' } }, 'Anatomie d\'une goélette en bois. Ton bateau sera un peu différent : on complétera sur place.'),
+    photoBox, file,
     h('div', { class: 'card boat-card' }, svgWrap, hint), info, quizBtn,
     h('div', { style: { height: '14px' } }), tabs, list));
-  drawInfo(); drawTabs(); drawList();
+  drawPhoto(); drawInfo(); drawTabs(); drawList();
 }
