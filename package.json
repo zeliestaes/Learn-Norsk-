@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "scripts": {
     "validate": "node scripts/validate-content.js",
-    "build": "node scripts/validate-content.js && node scripts/build-sw.js",
+    "build": "node scripts/validate-content.js && node scripts/build-sw.js && node scripts/build-sw.js bat",
     "start": "npx serve ."
   }
 }

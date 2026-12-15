@@ -319,21 +319,3 @@ select.search { appearance: none; }
 .hairgrid .chip { padding: 6px 2px 4px; display: flex; flex-direction: column; align-items: center; gap: 0; font-size: .72rem; line-height: 1.1; }
 .shop-item .thumb { width: 52px; height: 52px; border-radius: 12px; overflow: hidden; background: var(--bg); flex: none; }
 .shop-item .thumb svg { width: 100%; height: 100%; display: block; }
-
-/* ---- Båt : anatomie du bateau ---- */
-.boat-card { padding: 10px 0 8px; overflow: hidden; }
-.boat-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 12px; margin: 0 10px; }
-.boat-svg { display: block; height: auto; max-width: none; }
-.boat-hint { text-align: center; font-size: .85rem; margin: 6px 0 0; }
-.boat-svg .spot { cursor: pointer; }
-.boat-svg .hit { fill: transparent; }
-.boat-svg .ring { fill: none; stroke: transparent; stroke-width: 2; }
-.boat-svg .dot { fill: #fff; stroke: #c9783f; stroke-width: 1.8; }
-.boat-svg .spot.sel .ring { stroke: #c9783f; }
-.boat-svg .spot.sel .dot { fill: #c9783f; }
-.boat-svg .spot.ok .dot { fill: #3f8f6b; stroke: #1f6b49; }
-.boat-svg .spot.ok .ring { stroke: #3f8f6b; }
-.boat-svg .spot.ko .dot { fill: #c85757; stroke: #a03a3a; }
-.boat-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 4px; }
-.boat-tabs .chip { white-space: nowrap; }
-.boat-info .pron { color: var(--ink-soft); font-size: .92rem; }

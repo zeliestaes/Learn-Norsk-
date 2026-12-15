@@ -5,7 +5,7 @@ import { speak, sfx } from './audio.js';
 let DATA = null;
 async function load() {
   if (DATA) return DATA;
-  const r = await fetch('content/bateau.json', { cache: 'no-cache' });
+  const r = await fetch('bateau.json', { cache: 'no-cache' });
   if (!r.ok) throw new Error('bateau.json ' + r.status);
   return (DATA = await r.json());
 }

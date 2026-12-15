@@ -5,7 +5,6 @@ import { checkStreakOnLaunch } from './game.js';
 import { dueCount } from './leitner.js';
 import { h, toast } from './util.js';
 import * as S from './screens.js';
-import { Boat } from './boat.js';
 import { hasSynth } from './audio.js';
 
 const app = document.getElementById('app');
@@ -15,7 +14,6 @@ const TABS = [
   ['#/', '🗺️', 'Voyage'],
   ['#/revision', '🧠', 'Réviser'],
   ['#/lexique', '📖', 'Lexique'],
-  ['#/bateau', '⚓', 'Båt'],
   ['#/profil', '🏅', 'Profil'],
   ['#/reglages', '⚙️', 'Réglages'],
 ];
@@ -42,7 +40,6 @@ function route() {
     else if (a === 'chapitre') { S.Chapter(app, b); tab = '#/'; }
     else if (a === 'revision') { S.Review(app); tab = '#/revision'; }
     else if (a === 'lexique') { S.Lexicon(app); tab = '#/lexique'; }
-    else if (a === 'bateau') { Boat(app); tab = '#/bateau'; }
     else if (a === 'profil') { S.Profile(app); tab = '#/profil'; }
     else if (a === 'boutique') { S.Shop(app); tab = '#/profil'; }
     else if (a === 'personnage') { S.Character(app); tab = '#/profil'; }
