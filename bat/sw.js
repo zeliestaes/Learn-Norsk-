@@ -1,10 +1,10 @@
 /* Service worker : application utilisable hors ligne.
    La liste PRECACHE est générée par `node scripts/build-sw.js`. */
-const VERSION = 'fc12948ba5';
+const VERSION = '7683682eea';
 const CACHE = 'bat-' + VERSION;
 const PRECACHE = ['./'];
 // -- PRECACHE-START
-PRECACHE.push("./app.js", "./assets/nunito.woff2", "./audio.js", "./bateau.json", "./boat.js", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./index.html", "./manifest.webmanifest", "./style.css", "./util.js");
+PRECACHE.push("./app.js", "./assets/nunito.woff2", "./audio.js", "./bateau.json", "./boat.js", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./illus.js", "./index.html", "./manifest.webmanifest", "./style.css", "./util.js");
 // -- PRECACHE-END
 
 self.addEventListener('install', (e) => {

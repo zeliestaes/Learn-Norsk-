@@ -47,3 +47,9 @@ p { margin: 0 0 .6em; } small, .muted { color: var(--ink-soft); }
 .photo { display: block; width: 100%; max-height: 340px; object-fit: cover; border-radius: 12px; }
 .photo-empty { text-align: center; padding: 8px 12px 0; }
 .photo-card .row { justify-content: center; }
+.illus { display: block; width: 100%; height: auto; border-radius: 12px; }
+.illus-wrap { width: 52%; min-width: 170px; margin: 0 auto 12px; }
+.illus-wrap:empty { display: none; }
+.thumb { width: 66px; flex: none; }
+.thumb:empty { display: none; }
+.thumb .illus { border-radius: 8px; }
