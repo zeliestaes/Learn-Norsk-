@@ -42,3 +42,4 @@ p { margin: 0 0 .6em; } small, .muted { color: var(--ink-soft); }
 .boat-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 4px; }
 .boat-tabs .chip { white-space: nowrap; }
 
+.no2 { font-weight: 700; } .no2 .pron { font-weight: 800; font-size: .92rem; }

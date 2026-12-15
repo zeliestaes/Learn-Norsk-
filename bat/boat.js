@@ -99,11 +99,11 @@ function render(app, data) {
     info.replaceChildren(
       h('div', { class: 'row' },
         h('div', { style: { flex: 1 } },
-          h('div', { class: 'no', style: { fontSize: '1.4rem', fontWeight: 800 } }, sel.no),
-          h('div', { class: 'pron' }, sel.pron)),
+          h('div', { class: 'en', style: { fontSize: '1.4rem', fontWeight: 800 } }, sel.en),
+          h('div', { class: 'no2' }, sel.no, h('span', { class: 'pron' }, '  ' + sel.pron))),
         h('button', { class: 'icon-btn mint', 'aria-label': 'Écouter', onclick: () => speak(sel.no) }, '🔊'),
         h('button', { class: 'icon-btn lilac', 'aria-label': 'Écouter lentement', onclick: () => speak(sel.no, { slow: true }) }, '🐢')),
-      h('div', { style: { marginTop: '6px' } }, h('b', null, sel.fr), h('span', { class: 'muted' }, ' · ' + sel.en)),
+      h('div', { style: { marginTop: '6px' } }, h('b', null, sel.fr)),
       h('p', null, sel.desc),
       ...(sel.x == null ? [h('p', { class: 'muted' }, 'Pas dessiné sur le schéma : cherche-le sur le vrai bateau.')] : []));
   }
@@ -122,7 +122,7 @@ function render(app, data) {
     const rows = parts.filter((p) => group === 'all' || p.g === group);
     list.replaceChildren(...rows.map((p) => h('div', { class: 'word', onclick: () => { if (quiz) return; sel = p; mark(); drawInfo(); speak(p.no); if (p.x != null) reveal(p); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
       h('div', { class: 'top' },
-        h('div', { class: 'w' }, h('div', { class: 'no' }, p.no), h('div', { class: 'pron' }, p.pron), h('div', null, p.fr)),
+        h('div', { class: 'w' }, h('div', { class: 'no' }, p.en), h('div', null, p.no, h('span', { class: 'pron' }, '  ' + p.pron)), h('small', { class: 'muted' }, p.fr)),
         p.x == null ? h('small', { class: 'muted' }, 'liste') : h('small', { class: 'muted' }, '📍'),
         h('button', { class: 'icon-btn', 'aria-label': 'Écouter', onclick: (e) => { e.stopPropagation(); speak(p.no); } }, '🔊')))));
   }
@@ -170,7 +170,7 @@ function render(app, data) {
     info.replaceChildren(
       h('small', { class: 'muted' }, `Question ${quiz.i + 1} / ${quiz.order.length}`),
       h('div', { class: 'row' },
-        h('div', { style: { flex: 1 } }, h('div', { class: 'no', style: { fontSize: '1.4rem', fontWeight: 800 } }, t.no), h('div', { class: 'pron' }, t.pron)),
+        h('div', { style: { flex: 1 } }, h('div', { class: 'en', style: { fontSize: '1.4rem', fontWeight: 800 } }, t.en), h('div', { class: 'no2' }, t.no, h('span', { class: 'pron' }, '  ' + t.pron))),
         h('button', { class: 'icon-btn mint', 'aria-label': 'Écouter', onclick: () => speak(t.no) }, '🔊')),
       quiz.hint ? h('p', null, '💡 ', t.fr) : h('p', { class: 'muted' }, 'Touche cette pièce sur le schéma.'),
       h('button', { class: 'btn ghost small', onclick: stopQuiz }, 'Arrêter'));
