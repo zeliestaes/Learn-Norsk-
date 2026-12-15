@@ -1,0 +1,463 @@
+{
+ "groupes": {
+  "skrog": "Coque",
+  "rigg": "Mâts et gréement",
+  "seil": "Voiles",
+  "dekk": "Pont et accastillage",
+  "retn": "Directions"
+ },
+ "parts": [
+  {
+   "id": 1,
+   "g": "skrog",
+   "no": "en baug",
+   "fr": "la proue (l'avant)",
+   "en": "the bow",
+   "pron": "BÆUG",
+   "desc": "L'avant de la coque, la partie qui fend l'eau.",
+   "x": 84,
+   "y": 137
+  },
+  {
+   "id": 2,
+   "g": "skrog",
+   "no": "en hekk",
+   "fr": "la poupe (l'arrière)",
+   "en": "the stern",
+   "pron": "HEKK",
+   "desc": "L'arrière de la coque.",
+   "x": 336,
+   "y": 136
+  },
+  {
+   "id": 3,
+   "g": "skrog",
+   "no": "et skrog",
+   "fr": "la coque",
+   "en": "the hull",
+   "pron": "SKROOG",
+   "desc": "Le corps du bateau. En bois : des planches clouées ou boulonnées sur des membrures.",
+   "x": 240,
+   "y": 153
+  },
+  {
+   "id": 4,
+   "g": "skrog",
+   "no": "en planke",
+   "fr": "un bordé (planche de coque)",
+   "en": "a plank",
+   "pron": "PLANN-ke",
+   "desc": "Chaque planche de la coque. Le calfatage rend les joints étanches.",
+   "x": 160,
+   "y": 147
+  },
+  {
+   "id": 5,
+   "g": "skrog",
+   "no": "et spant",
+   "fr": "une membrure (couple)",
+   "en": "a frame / rib",
+   "pron": "SPANNT",
+   "desc": "Les « côtes » du bateau, fixées à la quille. Le bordé s'y fixe.",
+   "x": 212,
+   "y": 162
+  },
+  {
+   "id": 6,
+   "g": "skrog",
+   "no": "en kjøl",
+   "fr": "la quille",
+   "en": "the keel",
+   "pron": "ÇØL",
+   "desc": "La poutre qui court tout en bas, de l'avant à l'arrière. C'est la colonne vertébrale du bateau.",
+   "x": 210,
+   "y": 184
+  },
+  {
+   "id": 7,
+   "g": "skrog",
+   "no": "et ror",
+   "fr": "le gouvernail",
+   "en": "the rudder",
+   "pron": "ROOR",
+   "desc": "La grande pale à l'arrière qui dirige le bateau.",
+   "x": 347,
+   "y": 166
+  },
+  {
+   "id": 8,
+   "g": "skrog",
+   "no": "en rorpinne",
+   "fr": "la barre franche",
+   "en": "the tiller",
+   "pron": "ROOR-pin-ne",
+   "desc": "Le levier en bois fixé sur le gouvernail. Sur certains bateaux, on a une roue à la place (« et ratt »).",
+   "x": 322,
+   "y": 114
+  },
+  {
+   "id": 9,
+   "g": "skrog",
+   "no": "en vannlinje",
+   "fr": "la ligne de flottaison",
+   "en": "the waterline",
+   "pron": "VANN-lin-ye",
+   "desc": "La ligne où l'eau touche la coque.",
+   "x": 108,
+   "y": 172
+  },
+  {
+   "id": 10,
+   "g": "skrog",
+   "no": "et anker",
+   "fr": "l'ancre",
+   "en": "the anchor",
+   "pron": "ANN-ker",
+   "desc": "Pour s'immobiliser au mouillage. Elle est remontée avec le guindeau (« et ankerspill »).",
+   "x": 101,
+   "y": 147
+  },
+  {
+   "id": 11,
+   "g": "skrog",
+   "no": "en fender",
+   "fr": "un pare-battage",
+   "en": "a fender",
+   "pron": "FEN-der",
+   "desc": "Boudin accroché à la coque pour la protéger à quai.",
+   "x": 284,
+   "y": 140
+  },
+  {
+   "id": 12,
+   "g": "skrog",
+   "no": "en lensepumpe",
+   "fr": "une pompe de cale",
+   "en": "a bilge pump",
+   "pron": "LEN-se-pom-pe",
+   "desc": "Pour vider l'eau qui s'accumule au fond de la coque. Sur un bateau en bois, on la vérifie tous les jours."
+  },
+  {
+   "id": 13,
+   "g": "dekk",
+   "no": "et dekk",
+   "fr": "le pont",
+   "en": "the deck",
+   "pron": "DEKK",
+   "desc": "Le plancher du dessus, sur lequel on travaille.",
+   "x": 232,
+   "y": 129
+  },
+  {
+   "id": 14,
+   "g": "dekk",
+   "no": "en kahytt",
+   "fr": "la cabine (roof)",
+   "en": "the deckhouse / cabin",
+   "pron": "ka-HÜTT",
+   "desc": "La petite construction sur le pont, qui abrite l'escalier ou la timonerie.",
+   "x": 195,
+   "y": 121
+  },
+  {
+   "id": 15,
+   "g": "dekk",
+   "no": "en luke",
+   "fr": "une écoutille",
+   "en": "a hatch",
+   "pron": "LÜ-ke",
+   "desc": "Ouverture dans le pont pour descendre dans le bateau ou charger du matériel.",
+   "x": 111,
+   "y": 121
+  },
+  {
+   "id": 16,
+   "g": "dekk",
+   "no": "en skanse",
+   "fr": "le pavois (bordure)",
+   "en": "the bulwark",
+   "pron": "SKANN-se",
+   "desc": "La bordure pleine au bord du pont, qui protège de l'eau et des chutes.",
+   "x": 301,
+   "y": 124
+  },
+  {
+   "id": 17,
+   "g": "dekk",
+   "no": "et ankerspill",
+   "fr": "un guindeau",
+   "en": "a windlass",
+   "pron": "ANN-ker-spill",
+   "desc": "Treuil pour remonter l'ancre et la chaîne."
+  },
+  {
+   "id": 18,
+   "g": "dekk",
+   "no": "en pullert",
+   "fr": "une bitte d'amarrage",
+   "en": "a bollard",
+   "pron": "pul-LÆRT",
+   "desc": "Pour attacher le bateau à quai."
+  },
+  {
+   "id": 19,
+   "g": "dekk",
+   "no": "en klamp",
+   "fr": "un taquet",
+   "en": "a cleat",
+   "pron": "KLAMP",
+   "desc": "Pièce en bois ou métal sur laquelle on tourne une manœuvre."
+  },
+  {
+   "id": 20,
+   "g": "dekk",
+   "no": "en belegningsnagle",
+   "fr": "un cabillot",
+   "en": "a belaying pin",
+   "pron": "be-LEG-nings-nag-le",
+   "desc": "Cheville en bois sur laquelle on tourne les manœuvres, sur un bateau traditionnel."
+  },
+  {
+   "id": 21,
+   "g": "dekk",
+   "no": "en vinsj",
+   "fr": "un winch",
+   "en": "a winch",
+   "pron": "VINNSJ",
+   "desc": "Pour tirer fort sur une écoute ou une drisse."
+  },
+  {
+   "id": 22,
+   "g": "rigg",
+   "no": "en baugspryd",
+   "fr": "le beaupré",
+   "en": "the bowsprit",
+   "pron": "BÆUG-sprüd",
+   "desc": "Le mât horizontal qui dépasse à l'avant. Il porte les focs.",
+   "x": 40,
+   "y": 119
+  },
+  {
+   "id": 23,
+   "g": "rigg",
+   "no": "en fokkemast",
+   "fr": "le mât de misaine (avant)",
+   "en": "the foremast",
+   "pron": "FOK-ke-mast",
+   "desc": "Le mât le plus à l'avant. On dit aussi « formast ».",
+   "x": 140,
+   "y": 40
+  },
+  {
+   "id": 24,
+   "g": "rigg",
+   "no": "en stormast",
+   "fr": "le grand-mât",
+   "en": "the mainmast",
+   "pron": "STOOR-mast",
+   "desc": "Le mât principal, le plus grand sur la plupart des goélettes.",
+   "x": 250,
+   "y": 72
+  },
+  {
+   "id": 25,
+   "g": "rigg",
+   "no": "en bom",
+   "fr": "la bôme",
+   "en": "the boom",
+   "pron": "BOMM",
+   "desc": "La grosse pièce de bois horizontale qui tient le bas de la grand-voile.",
+   "x": 294,
+   "y": 109
+  },
+  {
+   "id": 26,
+   "g": "rigg",
+   "no": "en gaffel",
+   "fr": "la corne (gui haut)",
+   "en": "the gaff",
+   "pron": "GAFF-fel",
+   "desc": "La pièce de bois qui tient le haut de la voile (« voile à corne »).",
+   "x": 284,
+   "y": 40
+  },
+  {
+   "id": 27,
+   "g": "rigg",
+   "no": "en rå",
+   "fr": "une vergue",
+   "en": "a yard",
+   "pron": "ROH",
+   "desc": "Pièce horizontale qui tient une voile carrée.",
+   "x": 168,
+   "y": 64
+  },
+  {
+   "id": 28,
+   "g": "rigg",
+   "no": "et forstag",
+   "fr": "l'étai avant",
+   "en": "the forestay",
+   "pron": "FOR-staag",
+   "desc": "Câble qui retient le mât vers l'avant. Les focs y sont hissés.",
+   "x": 46,
+   "y": 87
+  },
+  {
+   "id": 29,
+   "g": "rigg",
+   "no": "et vant",
+   "fr": "un hauban",
+   "en": "a shroud",
+   "pron": "VANNT",
+   "desc": "Câbles qui tiennent le mât sur les côtés. Ils font partie du gréement dormant (« stående rigg »).",
+   "x": 162,
+   "y": 112
+  },
+  {
+   "id": 30,
+   "g": "rigg",
+   "no": "et fall",
+   "fr": "une drisse",
+   "en": "a halyard",
+   "pron": "FALL",
+   "desc": "Cordage qui sert à hisser une voile. Il fait partie du gréement courant (« løpende rigg »)."
+  },
+  {
+   "id": 31,
+   "g": "rigg",
+   "no": "en skjøt",
+   "fr": "une écoute",
+   "en": "a sheet",
+   "pron": "SJØTT",
+   "desc": "Cordage qui sert à régler une voile."
+  },
+  {
+   "id": 32,
+   "g": "rigg",
+   "no": "en blokk",
+   "fr": "une poulie",
+   "en": "a block",
+   "pron": "BLOKK",
+   "desc": "Poulie en bois ou métal, qui démultiplie la force."
+  },
+  {
+   "id": 33,
+   "g": "rigg",
+   "no": "et tau",
+   "fr": "un cordage",
+   "en": "a rope",
+   "pron": "TÆU",
+   "desc": "Le mot général. À bord, on parle plutôt de « fall » ou « skjøt » selon l'usage."
+  },
+  {
+   "id": 34,
+   "g": "seil",
+   "no": "et storseil",
+   "fr": "la grand-voile",
+   "en": "the mainsail",
+   "pron": "STOOR-sæil",
+   "desc": "La voile principale, sur le grand-mât.",
+   "x": 292,
+   "y": 78
+  },
+  {
+   "id": 35,
+   "g": "seil",
+   "no": "et råseil",
+   "fr": "une voile carrée",
+   "en": "a square sail",
+   "pron": "ROH-sæil",
+   "desc": "Voile rectangulaire hissée sur une vergue. Elle donne de la puissance au vent arrière.",
+   "x": 140,
+   "y": 80
+  },
+  {
+   "id": 36,
+   "g": "seil",
+   "no": "en klyver",
+   "fr": "le grand foc",
+   "en": "the outer jib",
+   "pron": "KLÜ-ver",
+   "desc": "La voile triangulaire la plus à l'avant, tendue vers le bout du beaupré.",
+   "x": 70,
+   "y": 98
+  },
+  {
+   "id": 37,
+   "g": "seil",
+   "no": "en fokk",
+   "fr": "le foc",
+   "en": "the jib",
+   "pron": "FOKK",
+   "desc": "La voile triangulaire entre le grand foc et le mât avant.",
+   "x": 112,
+   "y": 106
+  },
+  {
+   "id": 38,
+   "g": "seil",
+   "no": "et stagseil",
+   "fr": "une voile d'étai",
+   "en": "a staysail",
+   "pron": "STAAG-sæil",
+   "desc": "Voile triangulaire hissée sur un étai, entre les deux mâts.",
+   "x": 205,
+   "y": 82
+  },
+  {
+   "id": 39,
+   "g": "retn",
+   "no": "styrbord",
+   "fr": "tribord",
+   "en": "starboard",
+   "pron": "STÜR-bor",
+   "desc": "Le côté droit du bateau, en regardant vers l'avant."
+  },
+  {
+   "id": 40,
+   "g": "retn",
+   "no": "babord",
+   "fr": "bâbord",
+   "en": "port",
+   "pron": "BAA-bor",
+   "desc": "Le côté gauche du bateau, en regardant vers l'avant."
+  },
+  {
+   "id": 41,
+   "g": "retn",
+   "no": "forut",
+   "fr": "vers l'avant",
+   "en": "forward",
+   "pron": "for-UUT",
+   "desc": "Vers la proue."
+  },
+  {
+   "id": 42,
+   "g": "retn",
+   "no": "akter",
+   "fr": "vers l'arrière",
+   "en": "aft",
+   "pron": "AKK-ter",
+   "desc": "Vers la poupe."
+  },
+  {
+   "id": 43,
+   "g": "retn",
+   "no": "luv",
+   "fr": "au vent",
+   "en": "windward",
+   "pron": "LÜV",
+   "desc": "Le côté d'où vient le vent."
+  },
+  {
+   "id": 44,
+   "g": "retn",
+   "no": "lé",
+   "fr": "sous le vent",
+   "en": "leeward",
+   "pron": "LÉ",
+   "desc": "Le côté opposé au vent."
+  }
+ ]
+}

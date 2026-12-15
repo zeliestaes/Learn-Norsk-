@@ -1,10 +1,12 @@
 // Génère la liste des fichiers à précacher dans sw.js et change la version du cache.
-// Usage : node scripts/build-sw.js
+// Usage : node scripts/build-sw.js        (Norsk-reisen)
+//         node scripts/build-sw.js bat    (app Båt, dossier bat/)
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const root = path.join(__dirname, '..');
-const skip = new Set(['.git', '.github', 'scripts', 'node_modules', 'README.md', 'sw.js', 'package.json', 'package-lock.json', '.gitignore', '.nojekyll']);
+const sub = process.argv[2] || ''; // ex. « bat » pour l'app Båt
+const root = path.join(__dirname, '..', sub);
+const skip = new Set(['bat', '.git', '.github', 'scripts', 'node_modules', 'README.md', 'sw.js', 'package.json', 'package-lock.json', '.gitignore', '.nojekyll']);
 const files = [];
 (function walk(dir) {
   for (const f of fs.readdirSync(dir)) {
