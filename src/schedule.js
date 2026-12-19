@@ -14,6 +14,7 @@ export function availableCount() { return daysSince() + 1 + (state.bonus || 0); 
 export function unitStatus(u) {
   const done = isDone(u);
   if (!u.ready) return { open: false, done, reason: 'soon' };
+  if (u.bonus) return state.chapters[u.ch]?.validated || done ? { open: true, done } : { open: false, done, reason: 'bonus' };
   if (!done && (u.kind === 'recap' || (u.kind === 'synth' && C.chapters.find((c) => c.id === u.ch)?.revision))) {
     const rc = C.chapters.find((c) => c.id === u.ch);
     const covered = rc.couvre.map((id) => C.chapters.find((c) => c.id === id));

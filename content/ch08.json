@@ -126,7 +126,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Verbes de la maison",
@@ -153,7 +154,8 @@
         "no": "Marie og Anna flytter til Bergen. De leier en leilighet. Anna åpner døra, og Marie stenger vinduet. Marie lager suppe, og Anna vasker kjøkkenet. De ser et bilde på bordet. Det er et bilde av familien. Om kvelden sover Marie på soverommet, og Anna sover i stuen.",
         "fr": "Marie et Anna déménagent à Bergen. Elles louent un appartement. Anna ouvre la porte et Marie ferme la fenêtre. Marie prépare de la soupe et Anna nettoie la cuisine. Elles voient une photo sur la table. C'est une photo de la famille. Le soir, Marie dort dans la chambre et Anna dort dans le salon.",
         "aide": [
-          {"no": "av", "fr": "de"}
+          {"no": "av", "fr": "de"},
+          {"no": "bilde", "fr": "image"}
         ],
         "questions": [
           {
@@ -209,34 +211,37 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     }
   ],
   "synthese": {
-    "no": "Marie og Anna leier en leilighet i en gate i Bergen. Leiligheten har et kjøkken, en stue, et bad og et soverom. På kjøkkenet er det et kjøleskap og en komfyr. I stuen er det en sofa, en stol, et bord og en lampe. Boka er på bordet, og bildet er ved vinduet. På soverommet er det en seng og et skap. Nøkkelen er på bordet. Marie åpner døra, og Anna stenger vinduet. Naboen heter Per. Han bor i en etasje over dem. Det er et fint sted å bo!",
-    "fr": "Marie et Anna louent un appartement dans une rue de Bergen. L'appartement a une cuisine, un salon, une salle de bain et une chambre. Dans la cuisine, il y a un frigo et une cuisinière. Dans le salon, il y a un canapé, une chaise, une table et une lampe. Le livre est sur la table et la photo est près de la fenêtre. Dans la chambre, il y a un lit et une armoire. La clé est sur la table. Marie ouvre la porte et Anna ferme la fenêtre. Le voisin s'appelle Per. Il habite un étage au-dessus d'elles. C'est un bel endroit où habiter !",
+    "no": "Marie og Anna vil leie en leilighet i Bergen. De ser på en leilighet med to soverom, en stue og et kjøkken. Det er også et bad og en hage. I stuen er det en sofa, en stol og et bord. Lampen er på bordet, og boka er der også. På soverommet er det en seng og et skap. Marie åpner døra og ser ut av vinduet. Anna stenger vinduet, for det er sent. De lager te på kjøkkenet og vasker to kopper. «Her vil jeg bo!» sier Marie. På mandag flytter de inn.",
+    "fr": "Marie et Anna veulent louer un appartement à Bergen. Elles visitent un appartement avec deux chambres, un salon et une cuisine. Il y a aussi une salle de bain et un jardin. Dans le salon, il y a un canapé, une chaise et une table. La lampe est sur la table et le livre aussi. Dans la chambre, il y a un lit et une armoire. Marie ouvre la porte et regarde par la fenêtre. Anna ferme la fenêtre car il est tard. Elles préparent du thé dans la cuisine et lavent deux tasses. « Je veux habiter ici ! » dit Marie. Lundi, elles emménagent.",
     "aide": [
-      {"no": "over dem", "fr": "au-dessus d'elles"}
+      {"no": "ser ut av", "fr": "regarde par"},
+      {"no": "der", "fr": "là"},
+      {"no": "flytter inn", "fr": "emménagent"}
     ],
     "questions": [
       {
-        "q": "Qu'y a-t-il dans la cuisine ?",
-        "choix": ["Un frigo et une cuisinière", "Un lit", "Une douche"],
+        "q": "Combien de chambres a l'appartement ?",
+        "choix": ["Deux", "Une", "Trois"],
         "rep": 0
       },
       {
-        "q": "Où est le livre ?",
-        "choix": ["Sur la table", "Dans l'armoire", "Près de la porte"],
+        "q": "Qu'y a-t-il sur la table ?",
+        "choix": ["Une lampe et un livre", "Une tasse", "Une chaise"],
         "rep": 0
       },
       {
-        "q": "Qui ferme la fenêtre ?",
-        "choix": ["Anna", "Marie", "Per"],
+        "q": "Pourquoi Anna ferme-t-elle la fenêtre ?",
+        "choix": ["Parce qu'il est tard", "Parce qu'il pleut", "Parce qu'il fait froid"],
         "rep": 0
       },
       {
-        "q": "Où habite le voisin ?",
-        "choix": ["À l'étage au-dessus", "Dans le salon", "À Voss"],
+        "q": "Quand emménagent-elles ?",
+        "choix": ["Lundi", "Dimanche", "Demain"],
         "rep": 0
       }
     ]

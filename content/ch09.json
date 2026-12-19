@@ -42,7 +42,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Les verbes réfléchis",
@@ -69,7 +70,9 @@
         "no": "Marie våkner klokka sju. Hun står opp og dusjer på badet. Så kler hun på seg. Hun gleder seg til frokost. Anna våkner sent, og hun skynder seg. Etterpå setter de seg ved bordet. Om kvelden legger Marie seg klokka ti.",
         "fr": "Marie se réveille à sept heures. Elle se lève et se douche dans la salle de bain. Puis elle s'habille. Elle se réjouit du petit-déjeuner. Anna se réveille tard et elle se dépêche. Ensuite, elles s'assoient à la table. Le soir, Marie se couche à dix heures.",
         "aide": [
-          {"no": "ved", "fr": "à / près de"}
+          {"no": "ved", "fr": "à / près de"},
+          {"no": "frokost", "fr": "petit-déjeuner"},
+          {"no": "kvelden", "fr": "le soir"}
         ],
         "questions": [
           {
@@ -170,7 +173,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Poser des questions",
@@ -200,7 +204,8 @@
           {"no": "gjør", "fr": "fais"},
           {"no": "med", "fr": "avec"},
           {"no": "mye", "fr": "beaucoup"},
-          {"no": "spør", "fr": "demandes"}
+          {"no": "spør", "fr": "demandes"},
+          {"no": "tur", "fr": "balade"}
         ],
         "questions": [
           {
@@ -218,30 +223,34 @@
     }
   ],
   "synthese": {
-    "no": "Marie våkner klokka sju. Hun står opp, dusjer og kler på seg. Hun spiser frokost klokka åtte. Om formiddagen går hun på en kafé. Der leser hun en bok og skriver en tekst. Klokka tolv spiser hun lunsj med Anna. Om ettermiddagen går de en tur. Middag spiser de klokka seks. Om kvelden ser Marie på en film, eller hun lytter til musikk. Hun hviler seg og slapper av. Klokka ti legger hun seg. Hun gleder seg til i morgen!",
-    "fr": "Marie se réveille à sept heures. Elle se lève, se douche et s'habille. Elle prend son petit-déjeuner à huit heures. Dans la matinée, elle va dans un café. Là, elle lit un livre et écrit un texte. À midi, elle déjeune avec Anna. L'après-midi, elles font une promenade. Elles dînent à six heures. Le soir, Marie regarde un film ou elle écoute de la musique. Elle se repose et se détend. À dix heures, elle se couche. Elle se réjouit de demain !",
+    "no": "Marie våkner klokka sju. Hun står opp, dusjer og kler på seg. Hun gleder seg til dagen. Klokka åtte går hun på en kafé. Der tar hun en kaffe og leser en bok. Hun skriver også en tekst, men hun forstår ikke alt. Anna kommer sent, så Marie venter på henne. «Hvorfor kommer du så sent?» spør Marie. «Fordi jeg legger meg sent», svarer Anna. «Hva vil du ha, te eller kaffe?» «Jeg tar te.» Så setter de seg ved et bord, og Marie hjelper Anna med teksten.",
+    "fr": "Marie se réveille à sept heures. Elle se lève, se douche et s'habille. Elle se réjouit de la journée. À huit heures, elle va dans un café. Là, elle prend un café et lit un livre. Elle écrit aussi un texte mais elle ne comprend pas tout. Anna arrive tard alors Marie l'attend. « Pourquoi arrives-tu si tard ? » demande Marie. « Parce que je me couche tard », répond Anna. « Que veux-tu, du thé ou du café ? » « Je prends du thé. » Puis elles s'assoient à une table et Marie aide Anna avec le texte.",
     "aide": [
-      {"no": "slapper av", "fr": "se détend"}
+      {"no": "dagen", "fr": "la journée"},
+      {"no": "forstår", "fr": "comprend"},
+      {"no": "spør", "fr": "demande"},
+      {"no": "svarer", "fr": "répond"},
+      {"no": "kommer", "fr": "arrive / vient"}
     ],
     "questions": [
       {
-        "q": "À quelle heure Marie prend-elle le petit-déjeuner ?",
-        "choix": ["À huit heures", "À sept heures", "À midi"],
+        "q": "À quelle heure Marie se réveille-t-elle ?",
+        "choix": ["Sept heures", "Huit heures", "Six heures"],
         "rep": 0
       },
       {
-        "q": "Que fait-elle au café ?",
-        "choix": ["Elle lit et écrit", "Elle dort", "Elle cuisine"],
+        "q": "Que fait Marie au café ?",
+        "choix": ["Elle prend un café, lit et écrit", "Elle dort", "Elle fait du sport"],
         "rep": 0
       },
       {
-        "q": "Avec qui déjeune-t-elle ?",
-        "choix": ["Avec Anna", "Avec Jonas", "Avec Per"],
+        "q": "Pourquoi Anna arrive-t-elle tard ?",
+        "choix": ["Parce qu'elle se couche tard", "Parce qu'elle est malade", "Parce qu'elle a perdu sa clé"],
         "rep": 0
       },
       {
-        "q": "À quelle heure se couche-t-elle ?",
-        "choix": ["À dix heures", "À onze heures", "À neuf heures"],
+        "q": "Que prend Anna ?",
+        "choix": ["Du thé", "Du café", "De l'eau"],
         "rep": 0
       }
     ]

@@ -44,7 +44,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Fruits et légumes (pluriel)",
@@ -73,7 +74,8 @@
         "aide": [
           {"no": "litt", "fr": "un peu"},
           {"no": "hvor mye", "fr": "combien"},
-          {"no": "dyrt", "fr": "cher"}
+          {"no": "dyrt", "fr": "cher"},
+          {"no": "marked", "fr": "marché"}
         ],
         "questions": [
           {
@@ -130,7 +132,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Acheter et payer",
@@ -201,7 +204,9 @@
         "aide": [
           {"no": "noen", "fr": "quelques"},
           {"no": "alle", "fr": "tout le monde"},
-          {"no": "glade", "fr": "contents"}
+          {"no": "glade", "fr": "contents"},
+          {"no": "butikken", "fr": "le magasin"},
+          {"no": "pose", "fr": "sac"}
         ],
         "questions": [
           {
@@ -219,32 +224,32 @@
     }
   ],
   "synthese": {
-    "no": "Marie og Anna skal handle i Geiranger. Marie har en liste og en kurv. De går først til et bakeri og kjøper to brød. Så går de til et marked. Der selger de epler, bananer og tomater. Marie kjøper fem epler og tre bananer. Anna kjøper to løker og seks gulrøtter. De trenger også litt ost, smør og salt. «Hvor mye koster det?» spør Marie. «Det koster hundre kroner», sier en mann. Marie betaler og tar en pose. Eplene er deilige! Så går de hjem.",
-    "fr": "Marie et Anna vont faire les courses à Geiranger. Marie a une liste et un panier. Elles vont d'abord dans une boulangerie et achètent deux pains. Puis elles vont au marché. Là, on vend des pommes, des bananes et des tomates. Marie achète cinq pommes et trois bananes. Anna achète deux oignons et six carottes. Elles ont aussi besoin d'un peu de fromage, de beurre et de sel. « Combien ça coûte ? » demande Marie. « Ça coûte cent couronnes », dit un homme. Marie paie et prend un sac. Les pommes sont délicieuses ! Puis elles rentrent.",
+    "no": "Det er tilbud i dag, og mange kunder kommer. Marie går på et marked med to venner. Hun vil kjøpe fem epler, tre bananer og to appelsiner. Anna trenger fire tomater, to løker og seks gulrøtter. Hun vil også ha litt ost og litt smør. «Hva koster eplene?» spør Marie. «De koster ti kroner», sier en mann. Prisene er fine, så de kjøper mye. Marie betaler, og Anna velger en ost. Det er mange mennesker her, og alle er glade. De vil komme igjen i morgen.",
+    "fr": "Il y a une promotion aujourd'hui et beaucoup de clients viennent. Marie va au marché avec deux amis. Elle veut acheter cinq pommes, trois bananes et deux oranges. Anna a besoin de quatre tomates, deux oignons et six carottes. Elle veut aussi un peu de fromage et un peu de beurre. « Combien coûtent les pommes ? » demande Marie. « Elles coûtent dix couronnes », dit un homme. Les prix sont bons alors ils achètent beaucoup. Marie paie et Anna choisit un fromage. Il y a beaucoup de monde ici et tout le monde est content. Ils veulent revenir demain.",
     "aide": [
-      {"no": "først", "fr": "d'abord"},
-      {"no": "kjøper", "fr": "achète"},
-      {"no": "hjem", "fr": "à la maison"}
+      {"no": "marked", "fr": "marché"},
+      {"no": "litt", "fr": "un peu"},
+      {"no": "igjen", "fr": "de nouveau"}
     ],
     "questions": [
       {
-        "q": "Que achètent-elles à la boulangerie ?",
-        "choix": ["Deux pains", "Cinq pommes", "Du fromage"],
+        "q": "Que veut acheter Marie ?",
+        "choix": ["Cinq pommes, trois bananes et deux oranges", "Du fromage", "Des tomates"],
         "rep": 0
       },
       {
-        "q": "Combien de bananes Marie achète-t-elle ?",
-        "choix": ["Trois", "Cinq", "Six"],
+        "q": "De quoi Anna a-t-elle besoin ?",
+        "choix": ["Quatre tomates, deux oignons et six carottes", "Cinq pommes", "Du pain"],
         "rep": 0
       },
       {
-        "q": "Qu'achète Anna ?",
-        "choix": ["Deux oignons et six carottes", "Des pommes", "Du riz"],
+        "q": "Combien coûtent les pommes ?",
+        "choix": ["Dix couronnes", "Vingt couronnes", "Cinq couronnes"],
         "rep": 0
       },
       {
-        "q": "Combien coûtent les courses ?",
-        "choix": ["Cent couronnes", "Cinquante couronnes", "Vingt couronnes"],
+        "q": "Pourquoi achètent-ils beaucoup ?",
+        "choix": ["Parce que les prix sont bons", "Parce qu'ils ont faim", "Parce qu'il pleut"],
         "rep": 0
       }
     ]

@@ -167,7 +167,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "À l'hôtel",
@@ -209,34 +210,37 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     }
   ],
   "synthese": {
-    "no": "Marie vil reise til Molde. Hun går til stasjonen og kjøper en billett. «Når er avgang?» spør hun. «Toget går klokka åtte fra spor tre», sier en mann. Hun har en stor koffert og et pass. Hun må bytte tog en gang. På toget leser hun et kart over byen. Jonas kjører bil, og Anna tar bussen. Alle kommer til Molde. Marie har en reservasjon på et hotell. «Kan jeg få en nøkkel?» spør hun. «Vær så god», sier en dame. Hun er veldig fornøyd med reisen!",
-    "fr": "Marie veut partir pour Molde. Elle va à la gare et achète un billet. « Quand est le départ ? » demande-t-elle. « Le train part à huit heures du quai trois », dit un homme. Elle a une grande valise et un passeport. Elle doit changer de train une fois. Dans le train, elle lit une carte de la ville. Jonas conduit et Anna prend le bus. Tout le monde arrive à Molde. Marie a une réservation dans un hôtel. « Puis-je avoir une clé ? » demande-t-elle. « Voilà », dit une dame. Elle est très contente du voyage !",
+    "no": "Marie skal til Molde. Hun må kjøpe en billett på stasjonen. «Når er avgang?» spør hun. «Toget går fra spor tre klokka åtte», sier en mann. «Og når er ankomst?» «Klokka ti.» Marie kan ikke ta bussen, så hun tar toget. Anna har en bil, og Jonas vil ta en ferje. De har ikke samme rute, men alle kommer til Molde. Anna kan ikke komme tidlig, så hun må ta en drosje fra holdeplassen. Marie liker en lang reise. «Det er fint å ta toget!» sier hun.",
+    "fr": "Marie va à Molde. Elle doit acheter un billet à la gare. « Quand est le départ ? » demande-t-elle. « Le train part du quai trois à huit heures », dit un homme. « Et quand est l'arrivée ? » « À dix heures. » Marie ne peut pas prendre le bus alors elle prend le train. Anna a une voiture et Jonas veut prendre un ferry. Ils n'ont pas le même itinéraire mais tous arrivent à Molde. Anna ne peut pas venir tôt alors elle doit prendre un taxi à l'arrêt. Marie aime un long voyage. « C'est bien de prendre le train ! » dit-elle.",
     "aide": [
-      {"no": "fornøyd med", "fr": "content de"}
+      {"no": "samme", "fr": "même"},
+      {"no": "alle", "fr": "tout le monde"},
+      {"no": "komme", "fr": "venir / arriver"}
     ],
     "questions": [
       {
         "q": "À quelle heure part le train ?",
-        "choix": ["Huit heures", "Sept heures", "Dix heures"],
+        "choix": ["Huit heures", "Dix heures", "Neuf heures"],
         "rep": 0
       },
       {
-        "q": "Que doit faire Marie ?",
-        "choix": ["Changer de train une fois", "Prendre l'avion", "Prendre un ferry"],
+        "q": "Quand arrive-t-il ?",
+        "choix": ["À dix heures", "À huit heures", "À midi"],
         "rep": 0
       },
       {
-        "q": "Comment voyage Jonas ?",
-        "choix": ["En voiture", "En bus", "En train"],
+        "q": "Que doit faire Anna ?",
+        "choix": ["Prendre un taxi", "Prendre le bus", "Prendre le train"],
         "rep": 0
       },
       {
-        "q": "Que demande-t-elle à l'hôtel ?",
-        "choix": ["Une clé", "Une carte", "Un billet"],
+        "q": "Que veut prendre Jonas ?",
+        "choix": ["Un ferry", "Un taxi", "Un bus"],
         "rep": 0
       }
     ]

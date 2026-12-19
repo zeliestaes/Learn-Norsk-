@@ -168,7 +168,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Parler de son travail",
@@ -209,34 +210,37 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     }
   ],
   "synthese": {
-    "no": "Marie er student, men nå har hun en ny jobb på et kontor i Trondheim. Firmaet er stort. Hun har en sjef og mange kollegaer. Anna er sykepleier, og Jonas er ingeniør. Marie begynner å jobbe klokka åtte, og hun slutter klokka fire. Klokka ti har hun et møte, og klokka tolv tar hun en pause. Lønnen er god. I juli har hun to uker ferie. I helgen har hun fri. Hun har en plan: hun vil bli sjef i et firma!",
-    "fr": "Marie est étudiante mais maintenant elle a un nouvel emploi dans un bureau à Trondheim. L'entreprise est grande. Elle a un chef et beaucoup de collègues. Anna est infirmière et Jonas est ingénieur. Marie commence à travailler à huit heures et elle finit à seize heures. À dix heures, elle a une réunion et à midi, elle prend une pause. Le salaire est bon. En juillet, elle a deux semaines de vacances. Ce week-end, elle est libre. Elle a un projet : elle veut devenir chef dans une entreprise !",
+    "no": "Marie er student, men nå har hun en ny jobb på et kontor. Sjefen er snill, og kollegaene er hyggelige. Hun begynner å jobbe klokka åtte, og hun slutter klokka fire. Klokka ti har hun et møte. Lønnen er god, og firmaet er stort. Anna er sykepleier, og Jonas er ingeniør. Han arbeider i en stor bedrift og tjener godt. Per er kokk, og søsteren hans er lærer. Marie søker også en jobb som selger. Om kvelden studerer hun norsk. Det er en fin jobb!",
+    "fr": "Marie est étudiante mais maintenant elle a un nouvel emploi dans un bureau. Le chef est gentil et les collègues sont sympathiques. Elle commence à travailler à huit heures et elle finit à seize heures. À dix heures, elle a une réunion. Le salaire est bon et l'entreprise est grande. Anna est infirmière et Jonas est ingénieur. Il travaille dans une grande entreprise et gagne bien sa vie. Per est cuisinier et sa sœur est enseignante. Marie cherche aussi un emploi de vendeuse. Le soir, elle étudie le norvégien. C'est un bel emploi !",
     "aide": [
-      {"no": "men nå", "fr": "mais maintenant"}
+      {"no": "snill", "fr": "gentil"},
+      {"no": "hans", "fr": "son (à lui)"},
+      {"no": "stort", "fr": "grand (neutre)"}
     ],
     "questions": [
       {
-        "q": "Que fait Marie avant son nouvel emploi ?",
-        "choix": ["Elle est étudiante", "Elle est infirmière", "Elle est chef"],
+        "q": "Quel est le métier d'Anna ?",
+        "choix": ["Infirmière", "Ingénieure", "Cuisinière"],
         "rep": 0
       },
       {
-        "q": "À quelle heure finit-elle ?",
+        "q": "À quelle heure Marie finit-elle ?",
         "choix": ["Seize heures", "Quinze heures", "Dix-huit heures"],
         "rep": 0
       },
       {
-        "q": "Quand a-t-elle sa pause ?",
-        "choix": ["À midi", "À dix heures", "À quatre heures"],
+        "q": "Que fait Marie le soir ?",
+        "choix": ["Elle étudie le norvégien", "Elle travaille", "Elle fait du sport"],
         "rep": 0
       },
       {
-        "q": "Quel est son projet ?",
-        "choix": ["Devenir chef d'une entreprise", "Devenir infirmière", "Étudier"],
+        "q": "Où travaille Jonas ?",
+        "choix": ["Dans une grande entreprise", "Dans une banque", "Dans un café"],
         "rep": 0
       }
     ]

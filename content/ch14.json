@@ -171,7 +171,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "La météo et les prévisions",
@@ -213,34 +214,38 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     }
   ],
   "synthese": {
-    "no": "Det er høst i Kristiansund. Værmeldingen sier at det regner i dag, og det blåser mye. Det er ti grader, og det er ganske kaldt. Marie fryser, så hun tar på seg en regnjakke og støvler. Anna har en paraply. Om vinteren er det mørkt og kaldt, og det snør. Om våren smelter snøen, og om sommeren skinner sola. Marie liker sommeren, men Anna liker høsten. Dessverre er det ofte tåke og storm her. Det er et kaldt klima, men et fint land. Heldigvis er det sol i morgen!",
-    "fr": "C'est l'automne à Kristiansund. La météo dit qu'il pleut aujourd'hui et qu'il y a beaucoup de vent. Il fait dix degrés et il fait plutôt froid. Marie a froid alors elle met un imperméable et des bottes. Anna a un parapluie. En hiver, il fait sombre et froid et il neige. Au printemps, la neige fond et en été le soleil brille. Marie aime l'été mais Anna aime l'automne. Malheureusement, il y a souvent du brouillard et des tempêtes ici. C'est un climat froid mais un beau pays. Heureusement, il y a du soleil demain !",
+    "no": "Det er høst i Kristiansund, og været er ikke fint. Det er mye vind og regn, og det er ti grader. Det er også tåke, og himmelen er grå. Om vinteren er det kaldt, og det snør mye. Om våren er det litt varmt, men det regner ofte. Om sommeren er det sol, og det er tørt. Det er fire årstider her. Marie liker sommeren, men Anna liker høsten. «Det er et kaldt klima», sier Marie, «men jeg liker det.» Anna svarer: «I morgen blåser det, og kanskje er det storm!»",
+    "fr": "C'est l'automne à Kristiansund et il ne fait pas beau. Il y a beaucoup de vent et de pluie et il fait dix degrés. Il y a aussi du brouillard et le ciel est gris. En hiver, il fait froid et il neige beaucoup. Au printemps, il fait un peu chaud mais il pleut souvent. En été, il y a du soleil et il fait sec. Il y a quatre saisons ici. Marie aime l'été mais Anna aime l'automne. « C'est un climat froid », dit Marie, « mais je l'aime. » Anna répond : « Demain, il y aura du vent et peut-être une tempête ! »",
     "aide": [
-      {"no": "sier at", "fr": "dit que"}
+      {"no": "ofte", "fr": "souvent"},
+      {"no": "svarer", "fr": "répond"},
+      {"no": "kanskje", "fr": "peut-être"},
+      {"no": "litt", "fr": "un peu"}
     ],
     "questions": [
+      {
+        "q": "Quel temps fait-il aujourd'hui ?",
+        "choix": ["Du vent, de la pluie et du brouillard", "Du soleil", "De la neige"],
+        "rep": 0
+      },
       {
         "q": "Quelle est la température ?",
         "choix": ["Dix degrés", "Cinq degrés", "Vingt degrés"],
         "rep": 0
       },
       {
-        "q": "Que porte Marie ?",
-        "choix": ["Un imperméable et des bottes", "Un maillot", "Un manteau"],
+        "q": "Quelle saison Marie aime-t-elle ?",
+        "choix": ["L'été", "L'hiver", "Le printemps"],
         "rep": 0
       },
       {
-        "q": "Quelle saison Anna préfère-t-elle ?",
-        "choix": ["L'automne", "L'été", "L'hiver"],
-        "rep": 0
-      },
-      {
-        "q": "Quel temps fait-il demain ?",
-        "choix": ["Soleil", "Pluie", "Tempête"],
+        "q": "Que dit Anna pour demain ?",
+        "choix": ["Qu'il y aura du vent et peut-être une tempête", "Qu'il fera chaud", "Qu'il neigera"],
         "rep": 0
       }
     ]

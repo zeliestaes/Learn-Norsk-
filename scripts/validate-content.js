@@ -53,6 +53,7 @@ for (const c of index.chapters) {
   console.log(`Chapitre ${c.id} : ${c.titre}`);
   if (ch.id !== c.id) err(`${f} : id ${ch.id} ≠ ${c.id}`);
   if (!Array.isArray(ch.lecons) || ch.lecons.length !== nL) err(`${f} : ${nL} leçons attendues`);
+  if (c.id >= 8) { const core = (ch.lecons || []).filter((l) => !l.bonus).length; if (core !== 3) err(`${f} : 3 leçons de base attendues (non bonus), trouvé ${core}`); }
   (ch.lecons || []).forEach((l, li) => {
     const where = `${f} leçon ${li + 1}`;
     totalLessons++;

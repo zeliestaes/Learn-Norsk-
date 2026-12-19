@@ -220,7 +220,7 @@ export function Chapter(app, id) {
     }, h('span', { class: 'badge' }, done ? '✓' : st.open ? (u.kind === 'synth' ? '🏁' : u.kind === 'drill' ? '🏋️' : u.kind === 'recap' ? '🔁' : u.n) : '🔒'),
       h('span', { class: 't' }, h('b', null, title), h('small', null, sub)));
   });
-  const words = [...C.words.values()].filter((w) => w.ch === ch.id);
+  const words = [...C.words.values()].filter((w) => w.ch === ch.id && !w.bonus);
   app.replaceChildren(h('div', { class: 'screen' },
     h('button', { class: 'back', onclick: () => go('#/') }, '← Carte'),
     h('div', { class: 'card tint-blue' },
@@ -229,6 +229,7 @@ export function Chapter(app, id) {
       h('div', { class: 'bar', style: { marginTop: '10px' } }, h('i', { style: { width: Math.round(p.t * 100) + '%' } })),
       h('small', null, ch.revision ? `${p.done}/${p.total} · revois les chapitres ${ch.couvre[0]} à ${ch.couvre[ch.couvre.length - 1]}` : `${p.done}/${p.total} · ${words.length} mots`)),
     h('div', { class: 'list' }, items),
+    bonusCard(ch),
     practiceCard(ch),
     storiesCard(ch),
     ch.data ? h('button', {
@@ -241,6 +242,22 @@ export function Chapter(app, id) {
         b.disabled = false;
       },
     }, '📄 Télécharger le PDF du chapitre') : null));
+}
+
+function bonusCard(ch) {
+  if (!ch.bonusUnits?.length) return null;
+  const open = !!state.chapters[ch.id]?.validated;
+  return h('div', { class: 'card', style: { marginTop: '16px' } },
+    h('h3', null, '🌟 Pour aller plus loin (facultatif)'),
+    h('p', { class: 'muted' }, open ? 'Des mots en plus, à ton rythme. Ça ne compte pas dans le calendrier.' : 'Se débloque quand la synthèse du chapitre est validée.'),
+    h('div', { class: 'list', style: { marginTop: '10px' } }, ch.bonusUnits.map((u) => {
+      const done = isDone(u);
+      return h('button', {
+        class: 'item' + (open ? '' : ' locked'),
+        onclick: () => (open ? go('#/jouer/' + u.id) : toast('Valide d\'abord la synthèse du chapitre.')),
+      }, h('span', { class: 'badge' }, done ? '✓' : open ? '🌟' : '🔒'),
+        h('span', { class: 't' }, h('b', null, `Bonus · ${u.lesson.titre}`), h('small', null, done ? `Terminée · ${state.units[u.id].best} %` : '8 mots en plus')));
+    })));
 }
 
 const FOCI = [['vocab', '🔤 Vocabulaire'], ['write', '✍️ Écrire'], ['listen', '👂 Écouter'], ['sentences', '💬 Phrases']];
@@ -256,7 +273,7 @@ function practiceCard(ch) {
 
 // Un entraînement par leçon : ses 8 mots + ceux de la leçon précédente.
 function lessonDrills(ch) {
-  const done = ch.units.filter((u) => u.kind === 'lesson' && isDone(u));
+  const done = [...ch.units, ...(ch.bonusUnits || [])].filter((u) => u.kind === 'lesson' && isDone(u));
   if (!done.length) return null;
   return h('div', { style: { marginTop: '12px' } },
     h('small', { class: 'muted' }, 'Ou entraîne-toi sur une leçon précise :'),
@@ -370,7 +387,9 @@ export function Practice(app, chId, focus) {
   let words = ch ? chapterWords(ch.id).filter((w) => state.words[w.id]) : [];
   if (lm) {
     const n = +lm[1];
-    words = words.filter((w) => w.lesson === n || w.lesson === n - 1);
+    const un = unitById(`${ch.id}-${n}`);
+    const prevN = un ? un.prevN : n - 1;
+    words = [...C.words.values()].filter((w) => w.ch === ch.id && (w.lesson === n || (prevN && w.lesson === prevN)) && state.words[w.id]);
     focus = 'mix';
   }
   if (!ch || words.length < 4) { toast('Fais d\'abord quelques leçons de ce chapitre.'); return go('#/chapitre/' + chId); }
