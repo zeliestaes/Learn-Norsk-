@@ -71,7 +71,8 @@
         "aide": [
           {"no": "langt", "fr": "loin"},
           {"no": "den", "fr": "elle"},
-          {"no": "det", "fr": "elle (la poste)"}
+          {"no": "det", "fr": "elle (la poste)"},
+          {"no": "krysset", "fr": "le carrefour"}
         ],
         "questions": [
           {
@@ -170,7 +171,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Les nombres ordinaux",
@@ -211,34 +213,38 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     }
   ],
   "synthese": {
-    "no": "Marie er i Ålesund. Hun vil finne banken. Hun spør en mann: «Unnskyld, hvor er banken?» «Gå rett fram og ta første gate til høyre. Banken ligger mellom kirken og postkontoret, ved torget.» «Er det langt?» «Nei, det er nær.» Marie krysser en bro og følger veien. Foran skolen svinger hun til venstre. Så ser hun torget. Banken er der, og Anna venter utenfor. «Hei, Anna!» sier Marie. Etterpå går de sammen til et bakeri. Der kjøper de to brød og en kake.",
-    "fr": "Marie est à Ålesund. Elle veut trouver la banque. Elle demande à un homme : « Excusez-moi, où est la banque ? » « Allez tout droit et prenez la première rue à droite. La banque se trouve entre l'église et la poste, près de la place. » « C'est loin ? » « Non, c'est proche. » Marie traverse un pont et suit la route. Devant l'école, elle tourne à gauche. Puis elle voit la place. La banque est là et Anna attend devant. « Salut, Anna ! » dit Marie. Ensuite, elles vont ensemble dans une boulangerie. Là, elles achètent deux pains et un gâteau.",
+    "no": "Marie er i Ålesund og vil finne banken. Hun spør en mann: «Unnskyld, hvor er banken?» «Gå rett fram til krysset og ta til høyre. Banken er mellom kirken og postkontoret, ved torget.» «Er det langt?» «Nei, det er nær.» Marie går rett fram og tar til høyre. Hun ser en park og en bro. Foran kirken er Anna. «Hei!» sier Marie. «Er du inne i banken?» «Nei, jeg er ute», svarer Anna. «Torget er der borte, bak skolen.» Så går de sammen til en kafé.",
+    "fr": "Marie est à Ålesund et veut trouver la banque. Elle demande à un homme : « Excusez-moi, où est la banque ? » « Allez tout droit jusqu'au carrefour et prenez à droite. La banque est entre l'église et la poste, près de la place. » « C'est loin ? » « Non, c'est proche. » Marie va tout droit et prend à droite. Elle voit un parc et un pont. Devant l'église, il y a Anna. « Salut ! » dit Marie. « Es-tu dans la banque ? » « Non, je suis dehors », répond Anna. « La place est là-bas, derrière l'école. » Puis elles vont ensemble dans un café.",
     "aide": [
-      {"no": "der", "fr": "là"}
+      {"no": "spør", "fr": "demande"},
+      {"no": "langt", "fr": "loin"},
+      {"no": "svarer", "fr": "répond"},
+      {"no": "sammen", "fr": "ensemble"}
     ],
     "questions": [
       {
-        "q": "Que veut trouver Marie ?",
-        "choix": ["La banque", "L'école", "La poste"],
-        "rep": 0
-      },
-      {
-        "q": "Où se trouve la banque ?",
+        "q": "Où est la banque ?",
         "choix": ["Entre l'église et la poste", "Derrière l'école", "Près du pont"],
         "rep": 0
       },
       {
-        "q": "Où tourne-t-elle à gauche ?",
-        "choix": ["Devant l'école", "Au pont", "Sur la place"],
+        "q": "Que voit Marie ?",
+        "choix": ["Un parc et un pont", "Une gare", "Un hôpital"],
         "rep": 0
       },
       {
-        "q": "Que font-elles ensuite ?",
-        "choix": ["Elles vont à la boulangerie", "Elles rentrent", "Elles vont au parc"],
+        "q": "Où est Anna ?",
+        "choix": ["Dehors, devant l'église", "À l'intérieur de la banque", "À la poste"],
+        "rep": 0
+      },
+      {
+        "q": "Où est la place ?",
+        "choix": ["Là-bas, derrière l'école", "Devant la banque", "À droite de la poste"],
         "rep": 0
       }
     ]

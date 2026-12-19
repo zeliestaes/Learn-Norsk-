@@ -28,7 +28,9 @@
         "fr": "Marie aime le sport. Elle joue au tennis et fait du ski. Jonas joue au football dans une équipe. L'équipe a un bon entraîneur. Aujourd'hui, il y a un match à Røros. Marie et Anna regardent le match. Elles aiment le sport mais elles n'aiment pas le football.",
         "aide": [
           {"no": "laget", "fr": "l'équipe"},
-          {"no": "kampen", "fr": "le match"}
+          {"no": "kampen", "fr": "le match"},
+          {"no": "spiller", "fr": "joue"},
+          {"no": "trener", "fr": "s'entraîne"}
         ],
         "questions": [
           {
@@ -125,7 +127,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Randonnée et nature",
@@ -166,7 +169,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Préférences",
@@ -194,7 +198,8 @@
         "fr": "– Qu'est-ce que tu aimes le mieux, Marie ?\n– J'aime le ski le mieux mais j'aime aussi nager.\n– Je préfère le tennis. C'est amusant !\n– Le football est un peu ennuyeux, je trouve.\n– J'adore marcher et je préfère être dehors en montagne.\n– Moi aussi ! Veux-tu volontiers faire une balade demain ?\n– Oui, volontiers !",
         "aide": [
           {"no": "litt", "fr": "un peu"},
-          {"no": "synes jeg", "fr": "je trouve"}
+          {"no": "synes jeg", "fr": "je trouve"},
+          {"no": "svømme", "fr": "nager"}
         ],
         "questions": [
           {
@@ -212,10 +217,12 @@
     }
   ],
   "synthese": {
-    "no": "Marie liker sport, og hun trener tre ganger i uka. Hun går på ski og spiller tennis. Jonas spiller fotball i et lag, og laget har en god trener. I dag er det en kamp i Røros, men de taper. Anna liker å tegne og synge, og hun har en gitar. På søndag vandrer de i fjellet. De har en sekk med niste, et kompass og en kikkert. Stien er fin, og det er moro! Om natten sover de i et telt. Marie sier: «Jeg liker å gå tur best!»",
-    "fr": "Marie aime le sport et elle s'entraîne trois fois par semaine. Elle fait du ski et joue au tennis. Jonas joue au football dans une équipe et l'équipe a un bon entraîneur. Aujourd'hui, il y a un match à Røros mais ils perdent. Anna aime dessiner et chanter et elle a une guitare. Dimanche, ils font une randonnée en montagne. Ils ont un sac à dos avec un repas, une boussole et des jumelles. Le sentier est beau et c'est amusant ! La nuit, ils dorment dans une tente. Marie dit : « J'aime marcher le mieux ! »",
+    "no": "Marie elsker sport, og hun trener tre ganger i uka. Hun spiller tennis og går på ski. Jonas spiller fotball i et lag, og laget har en god trener. I dag er det en kamp, men de taper. Jonas liker ikke å tape, men han sier: «Det er moro å spille!» Anna foretrekker å svømme og danse. Hun synes fotball er kjedelig. «Jeg vil heller klatre», sier hun. Marie liker ski best. «Vil du gjerne spille tennis i morgen?» spør hun Anna. «Ja, gjerne!»",
+    "fr": "Marie adore le sport et elle s'entraîne trois fois par semaine. Elle joue au tennis et fait du ski. Jonas joue au football dans une équipe et l'équipe a un bon entraîneur. Aujourd'hui, il y a un match mais ils perdent. Jonas n'aime pas perdre mais il dit : « C'est amusant de jouer ! » Anna préfère nager et danser. Elle trouve le football ennuyeux. « Je préfère grimper », dit-elle. Marie aime le ski le mieux. « Veux-tu volontiers jouer au tennis demain ? » demande-t-elle à Anna. « Oui, volontiers ! »",
     "aide": [
-      {"no": "de", "fr": "ils"}
+      {"no": "laget", "fr": "l'équipe"},
+      {"no": "synes", "fr": "trouve"},
+      {"no": "spør", "fr": "demande"}
     ],
     "questions": [
       {
@@ -224,18 +231,18 @@
         "rep": 0
       },
       {
-        "q": "Que font Jonas et son équipe aujourd'hui ?",
-        "choix": ["Ils perdent le match", "Ils gagnent", "Ils s'entraînent"],
+        "q": "Que se passe-t-il au match ?",
+        "choix": ["Jonas et son équipe perdent", "Ils gagnent", "Le match est annulé"],
         "rep": 0
       },
       {
-        "q": "Qu'emportent-ils en randonnée ?",
-        "choix": ["Un sac avec un repas, une boussole et des jumelles", "Une voiture", "Un parapluie"],
+        "q": "Qu'est-ce qu'Anna préfère ?",
+        "choix": ["Nager et danser", "Le football", "Le tennis"],
         "rep": 0
       },
       {
-        "q": "Où dorment-ils ?",
-        "choix": ["Dans une tente", "À l'hôtel", "Dans la cabane"],
+        "q": "Quel sport Marie préfère-t-elle ?",
+        "choix": ["Le ski", "Le tennis", "Le football"],
         "rep": 0
       }
     ]

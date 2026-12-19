@@ -84,7 +84,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Les vêtements",
@@ -169,7 +170,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Essayer et choisir",
@@ -196,7 +198,8 @@
         "no": "Marie vil prøve en ny kjole. Den er lang og blå. Størrelsen er stor, og kjolen passer ikke. Hun prøver en liten kjole. Den er kort, men den passer. Anna sier: «Du har en ny, pen kjole!» Marie sier takk. Hun vil ha den.",
         "fr": "Marie veut essayer une nouvelle robe. Elle est longue et bleue. La taille est grande et la robe ne va pas. Elle essaie une petite robe. Elle est courte mais elle va bien. Anna dit : « Tu as une nouvelle jolie robe ! » Marie dit merci. Elle la veut.",
         "aide": [
-          {"no": "den", "fr": "elle / celle-ci"}
+          {"no": "den", "fr": "elle / celle-ci"},
+          {"no": "pen", "fr": "joli / jolie"}
         ],
         "questions": [
           {
@@ -214,32 +217,34 @@
     }
   ],
   "synthese": {
-    "no": "Det er lørdag, og Marie og Anna prøver klær. Marie har på seg en blå jakke og ei svart bukse. Hun vil prøve en rød kjole. Kjolen er pen, men den er for stor. Hun prøver en liten, rød kjole. Den er kort, men den passer. Anna liker den røde kjolen, men hun vil ha en grønn kjole. Hun har allerede en hvit kjole og en gul genser. Anna har en grå frakk, et rødt skjerf og en brun veske. Marie sier: «Den røde kjolen er ny, og jeg liker den!»",
-    "fr": "C'est samedi et Marie et Anna essaient des vêtements. Marie porte une veste bleue et un pantalon noir. Elle veut essayer une robe rouge. La robe est jolie mais elle est trop grande. Elle essaie une petite robe rouge. Elle est courte mais elle va bien. Anna aime la robe rouge mais elle veut une robe verte. Elle a déjà une robe blanche et un pull jaune. Anna a un manteau gris, une écharpe rouge et un sac marron. Marie dit : « La robe rouge est neuve et je l'aime ! »",
+    "no": "Marie er i en butikk og vil ha en ny jakke. Hun ser på en rød jakke, men den er for stor. Så prøver hun en grønn jakke, men den passer ikke heller. «Har dere en blå jakke i en liten størrelse?» spør hun. Selgeren kommer med en blå jakke. Den er ny, og den passer fint. Marie har også en hvit skjorte og ei svart bukse. Anna liker en gul kjole, men den er for kort. Hun vil ha en lang kjole. Til slutt tar Marie den blå jakken, og Anna tar en grå genser.",
+    "fr": "Marie est dans un magasin et veut une nouvelle veste. Elle regarde une veste rouge mais elle est trop grande. Puis elle essaie une veste verte mais elle ne va pas non plus. « Avez-vous une veste bleue en petite taille ? » demande-t-elle. Le vendeur arrive avec une veste bleue. Elle est neuve et elle va bien. Marie a aussi une chemise blanche et un pantalon noir. Anna aime une robe jaune mais elle est trop courte. Elle veut une robe longue. Finalement, Marie prend la veste bleue et Anna prend un pull gris.",
     "aide": [
-      {"no": "klær", "fr": "vêtements"},
+      {"no": "butikk", "fr": "magasin"},
       {"no": "for", "fr": "trop"},
-      {"no": "allerede", "fr": "déjà"}
+      {"no": "heller", "fr": "non plus"},
+      {"no": "selgeren", "fr": "le vendeur"},
+      {"no": "til slutt", "fr": "finalement"}
     ],
     "questions": [
       {
-        "q": "Que porte Marie ?",
-        "choix": ["Une veste bleue et un pantalon noir", "Une robe rouge", "Un pull gris"],
+        "q": "Pourquoi Marie ne prend-elle pas la veste rouge ?",
+        "choix": ["Elle est trop grande", "Elle est trop chère", "Elle est trop longue"],
         "rep": 0
       },
       {
-        "q": "Pourquoi la première robe rouge ne va-t-elle pas ?",
-        "choix": ["Elle est trop grande", "Elle est trop longue", "Elle est verte"],
+        "q": "Quelle veste prend-elle finalement ?",
+        "choix": ["La bleue", "La verte", "La rouge"],
         "rep": 0
       },
       {
-        "q": "Quelle robe veut Anna ?",
-        "choix": ["Une robe verte", "Une robe blanche", "Une robe rouge"],
+        "q": "Que reproche Anna à la robe jaune ?",
+        "choix": ["Elle est trop courte", "Elle est trop longue", "Elle est trop grande"],
         "rep": 0
       },
       {
-        "q": "De quelle couleur est l'écharpe d'Anna ?",
-        "choix": ["Rouge", "Verte", "Grise"],
+        "q": "Que prend Anna ?",
+        "choix": ["Un pull gris", "Une robe longue", "Une veste bleue"],
         "rep": 0
       }
     ]

@@ -168,7 +168,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Au téléphone",
@@ -211,35 +212,38 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     }
   ],
   "synthese": {
-    "no": "Marie har en ny mobil, og hun bruker den hver dag. Hun skriver en melding til Anna, og Anna svarer henne. Hun ringer Jonas, men han er opptatt. Da sender hun ham en melding: «Ring meg tilbake!» Jonas ringer henne i kveld. De snakker i en time. Marie glemmer passordet til kontoen sin, og hun spør Anna om hjelp. Anna sender henne en lenke og en video. Marie lader mobilen, for batteriet er tomt. Før hun legger seg, sender hun et bilde til familien. De svarer henne: «God natt, vi savner deg!»",
-    "fr": "Marie a un nouveau portable et elle l'utilise chaque jour. Elle écrit un message à Anna et Anna lui répond. Elle appelle Jonas mais il est occupé. Alors elle lui envoie un message : « Rappelle-moi ! » Jonas l'appelle ce soir. Ils parlent pendant une heure. Marie oublie le mot de passe de son compte et elle demande de l'aide à Anna. Anna lui envoie un lien et une vidéo. Marie charge le portable car la batterie est vide. Avant de se coucher, elle envoie une photo à sa famille. Ils lui répondent : « Bonne nuit, tu nous manques ! »",
+    "no": "Marie har en ny mobil, og skjermen er stor. Hun skriver en melding til Anna, og Anna svarer henne. Så ringer hun Jonas, men han svarer ikke. Da sender hun ham en e-post: «Ring meg i kveld!» Anna lader mobilen sin, for batteriet er ikke bra. Jonas ringer Marie, og de snakker i en time. «Er det din telefon eller min?» spør Marie. «Det er min», sier Jonas, «og dette er din lader.» De laster ned en app og sender hverandre meldinger. De er glade for appen.",
+    "fr": "Marie a un nouveau portable et l'écran est grand. Elle écrit un message à Anna et Anna lui répond. Puis elle appelle Jonas mais il ne répond pas. Alors elle lui envoie un courriel : « Appelle-moi ce soir ! » Anna charge son portable car la batterie n'est pas bonne. Jonas appelle Marie et ils parlent pendant une heure. « Est-ce ton téléphone ou le mien ? » demande Marie. « C'est le mien », dit Jonas, « et voici ton chargeur. » Ils téléchargent une application et s'envoient des messages. Ils sont contents de l'application.",
     "aide": [
-      {"no": "tomt", "fr": "vide"},
-      {"no": "før", "fr": "avant"}
+      {"no": "snakker", "fr": "parlent"},
+      {"no": "ham", "fr": "lui"},
+      {"no": "for", "fr": "car"},
+      {"no": "dette", "fr": "ceci"}
     ],
     "questions": [
       {
-        "q": "Pourquoi Marie ne parle-t-elle pas à Jonas tout de suite ?",
-        "choix": ["Il est occupé", "Il dort", "Son téléphone est éteint"],
+        "q": "Pourquoi Marie envoie-t-elle un courriel à Jonas ?",
+        "choix": ["Il ne répond pas au téléphone", "Il n'a pas de portable", "Il est malade"],
         "rep": 0
       },
       {
-        "q": "Qu'oublie Marie ?",
-        "choix": ["Un mot de passe", "Son téléphone", "Sa clé"],
+        "q": "Qu'est-ce qui ne va pas avec le téléphone d'Anna ?",
+        "choix": ["La batterie", "L'écran", "Le chargeur"],
         "rep": 0
       },
       {
-        "q": "Que fait Anna pour l'aider ?",
-        "choix": ["Elle envoie un lien et une vidéo", "Elle l'appelle", "Elle vient"],
+        "q": "Combien de temps parlent Marie et Jonas ?",
+        "choix": ["Une heure", "Une minute", "Deux heures"],
         "rep": 0
       },
       {
-        "q": "Qu'envoie Marie à sa famille ?",
-        "choix": ["Une photo", "Une vidéo", "Un message vocal"],
+        "q": "À qui est le téléphone selon Jonas ?",
+        "choix": ["À lui", "À Marie", "À Anna"],
         "rep": 0
       }
     ]

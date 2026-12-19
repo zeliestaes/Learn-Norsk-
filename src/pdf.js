@@ -61,7 +61,7 @@ function buildDoc(jsPDF, ch) {
     need(40);
     doc.setFillColor(191, 223, 245); doc.roundedRect(M, y, CW, 9, 2, 2, 'F');
     doc.setFont('helvetica', 'bold'); doc.setFontSize(12); doc.setTextColor(...INK);
-    doc.text(clean(`Leçon ${li + 1} · ${l.titre}`), M + 3, y + 6.2);
+    doc.text(clean(`${l.bonus ? 'Bonus' : 'Leçon'} ${li + 1} · ${l.titre}`), M + 3, y + 6.2);
     y += 13;
 
     block('Vocabulaire', { size: 11, style: 'bold', color: BLUE, gap: 1 });

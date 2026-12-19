@@ -76,11 +76,11 @@ export function buildLesson(unit) {
   const audio = audioOk();
 
   // 1) Rappel : on revoit d'abord les mots de la leçon précédente (ou les plus fragiles du chapitre précédent).
-  let prev = unit.n > 1 ? lessonWords(unit.ch, unit.n - 1) : chapterWords(unit.ch - 1).filter((w) => state.words[w.id]);
+  let prev = unit.prevN ? lessonWords(unit.ch, unit.prevN) : chapterWords(unit.ch - 1).filter((w) => state.words[w.id]);
   prev = prev.sort((a, b) => level5(a.id) - level5(b.id)).slice(0, 8);
   if (prev.length >= 4) {
     const rp = cyc(prev);
-    seq.push({ type: 'note', info: true, ids: [], title: 'Rappel', text: unit.n > 1 ? 'On commence par revoir les mots de la leçon précédente.' : 'On commence par revoir quelques mots du chapitre précédent.' });
+    seq.push({ type: 'note', info: true, ids: [], title: 'Rappel', text: unit.prevN ? 'On commence par revoir les mots de la leçon précédente.' : 'On commence par revoir quelques mots du chapitre précédent.' });
     seq.push(...noRepeat([
       mk.mcq(rp(), prev, 'no-fr'), mk.mcq(rp(), prev, 'fr-no'),
       mk.translateWord(rp()), mk.translateWord(rp()),

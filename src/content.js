@@ -5,6 +5,7 @@ export const C = {
   units: [],         // toutes les unités dans l'ordre du parcours
   course: [],        // unités des chapitres >= 6 (rythme quotidien)
   free: [],          // unités des chapitres 1-5
+  bonus: [],         // leçons facultatives (hors parcours et calendrier)
 };
 
 export const FOCUS_LABEL = { vocab: 'vocabulaire', write: 'écrire', listen: 'écouter', sentences: 'phrases', mix: 'mixte', mixlong: 'mixte' };
@@ -25,7 +26,7 @@ async function getJSON(url) {
 
 export async function loadContent() {
   const index = await getJSON('content/index.json');
-  C.chapters = []; C.words.clear(); C.units = []; C.course = []; C.free = [];
+  C.chapters = []; C.words.clear(); C.units = []; C.course = []; C.free = []; C.bonus = [];
   const loaded = await Promise.all(index.chapters.map(async (c) => {
     if (!c.fichier) return { ...c, ready: false, data: null };
     try { return { ...c, ready: true, data: await getJSON('content/' + c.fichier) }; }
@@ -47,15 +48,25 @@ export async function loadContent() {
     const nLessons = ch.data?.lecons?.length || (ch.id <= 5 ? 2 : 5);
     const free = ch.id <= 5;
     const drill = (k, scope, focus, titre) => ch.units.push({ id: `${ch.id}-D${k}`, ch: ch.id, kind: 'drill', n: k, scope, focus, lesson: null, ready: !!ch.data, titre });
+    const isBonus = (l) => !!ch.data?.lecons?.[l - 1]?.bonus;
+    const coreNs = [];
+    for (let l = 1; l <= nLessons; l++) if (!isBonus(l)) coreNs.push(l);
+    ch.bonusUnits = [];
     for (let l = 1; l <= nLessons; l++) {
       const lesson = ch.data?.lecons?.[l - 1] || null;
-      ch.units.push({ id: `${ch.id}-${l}`, ch: ch.id, kind: 'lesson', n: l, lesson, ready: !!lesson, titre: lesson?.titre || `Leçon ${l}` });
+      const bonus = isBonus(l);
+      const ci = coreNs.indexOf(l);
+      const prevN = bonus ? coreNs[coreNs.length - 1] : (ci > 0 ? coreNs[ci - 1] : 0);
+      const unit = { id: `${ch.id}-${l}`, ch: ch.id, kind: 'lesson', n: l, lesson, bonus, prevN, ready: !!lesson, titre: lesson?.titre || `Leçon ${l}` };
+      if (bonus) { ch.bonusUnits.push(unit); C.bonus.push(unit); } else ch.units.push(unit);
       if (lesson) lesson.mots.forEach((w, i) => {
         const id = `${ch.id}-${l}-${i + 1}`;
-        C.words.set(id, { id, ch: ch.id, lesson: l, ...parseNo(w.no), ...w });
+        C.words.set(id, { id, ch: ch.id, lesson: l, bonus, ...parseNo(w.no), ...w });
       });
+      if (bonus) continue;
       // Un drill juste après chaque paquet de 8 mots (le dernier couvre tout le chapitre).
-      if (!free) drill(l, l === nLessons ? 'all' : l, 'mix', l === nLessons ? 'Entraînement du chapitre' : `Entraînement · leçon ${l}`);
+      const last = ci === coreNs.length - 1;
+      if (!free) { const d = drill(l, last ? 'all' : l, 'mix', last ? 'Entraînement du chapitre' : `Entraînement · leçon ${l}`); ch.units[ch.units.length - 1].prevN = prevN; }
       else if (l === 1 || l === 2) drill(l, l, 'mix', `Entraînement · leçon ${l}`);
     }
     if (free) { drill(3, 'all', 'listen', 'Entraînement · écouter'); drill(4, 'all', 'sentences', 'Entraînement · phrases'); }
@@ -70,10 +81,10 @@ export async function loadContent() {
 
 export function drillWords(u) {
   if (u.scope === 'all') return chapterWords(u.ch);
-  return [...lessonWords(u.ch, u.scope), ...(u.scope > 1 ? lessonWords(u.ch, u.scope - 1) : [])];
+  return [...lessonWords(u.ch, u.scope), ...(u.prevN ? lessonWords(u.ch, u.prevN) : (u.scope > 1 && u.prevN === undefined ? lessonWords(u.ch, u.scope - 1) : []))];
 }
 
 export const chapterById = (id) => C.chapters.find((c) => c.id === id);
-export const unitById = (id) => C.units.find((u) => u.id === id);
-export const chapterWords = (chId) => [...C.words.values()].filter((w) => w.ch === chId);
+export const unitById = (id) => C.units.find((u) => u.id === id) || C.bonus.find((u) => u.id === id);
+export const chapterWords = (chId) => [...C.words.values()].filter((w) => w.ch === chId && !w.bonus);
 export const lessonWords = (chId, n) => [...C.words.values()].filter((w) => w.ch === chId && w.lesson === n);

@@ -82,7 +82,8 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     },
     {
       "titre": "Être malade",
@@ -113,7 +114,9 @@
           {"no": "ikke sant", "fr": "n'est-ce pas"},
           {"no": "bare", "fr": "seulement"},
           {"no": "snart", "fr": "bientôt"},
-          {"no": "igjen", "fr": "de nouveau"}
+          {"no": "igjen", "fr": "de nouveau"},
+          {"no": "halsen", "fr": "la gorge"},
+          {"no": "hoste", "fr": "tousser"}
         ],
         "questions": [
           {
@@ -210,35 +213,40 @@
             "rep": 0
           }
         ]
-      }
+      },
+      "bonus": true
     }
   ],
   "synthese": {
-    "no": "Marie er syk. Hun har vondt i hodet og i halsen, og hun har feber og en hoste. Hun ser trøtt ut. Hun har en avtale hos legen klokka ti. Legen sier: «Du har en forkjølelse.» Han skriver en resept, og Marie går til apoteket. Hun kjøper medisin og tar en tablett. Anna kommer hjem til Marie. Hun har blå øyne og langt, brunt hår. Hun smiler og sier: «Hvil deg! Du blir snart frisk.» To dager senere er Marie frisk igjen, og hun føler seg bra!",
-    "fr": "Marie est malade. Elle a mal à la tête et à la gorge et elle a de la fièvre et de la toux. Elle a l'air fatiguée. Elle a rendez-vous chez le médecin à dix heures. Le médecin dit : « Vous avez un rhume. » Il écrit une ordonnance et Marie va à la pharmacie. Elle achète des médicaments et prend un comprimé. Anna vient chez Marie. Elle a les yeux bleus et les cheveux longs et bruns. Elle sourit et dit : « Repose-toi ! Tu seras bientôt guérie. » Deux jours plus tard, Marie est de nouveau guérie et elle se sent bien !",
+    "no": "Marie er syk. Hun har vondt i hodet og i øret, og hun har feber og en hoste. Hun er veldig trøtt. Hun ringer til legen og har en avtale klokka ti. Legen ser på øynene og ørene hennes. «Du har en forkjølelse», sier han. Han skriver en resept, og Marie går til apoteket. Hun kjøper medisin og tar en tablett. En pasient venter på apoteket, men Marie har ikke tid. Anna kommer hjem til henne og sier: «Sov litt! Du blir snart frisk.» To dager senere er Marie frisk igjen.",
+    "fr": "Marie est malade. Elle a mal à la tête et à l'oreille et elle a de la fièvre et de la toux. Elle est très fatiguée. Elle appelle le médecin et a un rendez-vous à dix heures. Le médecin regarde ses yeux et ses oreilles. « Vous avez un rhume », dit-il. Il écrit une ordonnance et Marie va à la pharmacie. Elle achète des médicaments et prend un comprimé. Un patient attend à la pharmacie mais Marie n'a pas le temps. Anna vient chez elle et dit : « Dors un peu ! Tu seras bientôt guérie. » Deux jours plus tard, Marie est de nouveau guérie.",
     "aide": [
+      {"no": "tid", "fr": "temps"},
       {"no": "hjem til", "fr": "chez"},
-      {"no": "senere", "fr": "plus tard"}
+      {"no": "litt", "fr": "un peu"},
+      {"no": "blir", "fr": "seras"},
+      {"no": "senere", "fr": "plus tard"},
+      {"no": "igjen", "fr": "de nouveau"}
     ],
     "questions": [
       {
         "q": "Où Marie a-t-elle mal ?",
-        "choix": ["À la tête et à la gorge", "Au dos", "Aux pieds"],
+        "choix": ["À la tête et à l'oreille", "Au dos", "Au ventre"],
         "rep": 0
       },
       {
         "q": "Que dit le médecin ?",
-        "choix": ["Qu'elle a un rhume", "Qu'elle a une fracture", "Qu'elle est en bonne santé"],
+        "choix": ["Qu'elle a un rhume", "Qu'elle est en bonne santé", "Qu'elle a une fracture"],
         "rep": 0
       },
       {
-        "q": "Où achète-t-elle les médicaments ?",
-        "choix": ["À la pharmacie", "Au supermarché", "À la banque"],
+        "q": "Que fait Marie après la consultation ?",
+        "choix": ["Elle va à la pharmacie", "Elle rentre en avion", "Elle va au restaurant"],
         "rep": 0
       },
       {
         "q": "Au bout de combien de temps est-elle guérie ?",
-        "choix": ["Deux jours", "Une semaine", "Un mois"],
+        "choix": ["Deux jours", "Une semaine", "Un jour"],
         "rep": 0
       }
     ]
