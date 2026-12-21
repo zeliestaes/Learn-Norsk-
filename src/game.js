@@ -113,20 +113,18 @@ export function addXp(n) { state.xp += n; bump('xp', n); }
 export function addCoins(n) { state.coins += n; save(); }
 
 export function checkStreakOnLaunch() {
+  // La série n'est jamais perdue : si tu oublies un jour, elle est simplement mise en pause.
+  if (!state.streakRestored35) {
+    state.streakRestored35 = true;
+    if ((state.streak || 0) < 35) state.streak = 35;
+    state.bestStreak = Math.max(state.bestStreak || 0, state.streak);
+    save();
+    return 'Ta série de 35 jours est rétablie 🔥';
+  }
   const t = today();
   if (!state.lastActive) return null;
   const missed = dayDiff(state.lastActive, t) - 1;
-  if (missed <= 0) return null;
-  if (state.freezes >= missed) {
-    state.freezes -= missed;
-    state.lastActive = addDays(t, -1);
-    save();
-    return `Ton gel de série a protégé ta série de ${state.streak} jours ❄️`;
-  }
-  const lost = state.streak;
-  state.streak = 0;
-  save();
-  return lost > 1 ? `Série interrompue (${lost} jours). On repart ! 💪` : null;
+  return missed > 0 && state.streak > 1 ? `Ta série de ${state.streak} jours est en pause 🔥 — elle repart dès aujourd'hui !` : null;
 }
 export function touchStreak() {
   const t = today();
