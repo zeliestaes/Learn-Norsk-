@@ -9,7 +9,7 @@ const fresh = () => ({
   units: {},      // "6-1" -> { done, best, n, date }
   chapters: {},   // id -> { validated, best, date }
   xp: 0, coins: 0,
-  streak: 0, bestStreak: 0, lastActive: null, freezes: 0,
+  streak: 0, streakRestored35: false, bestStreak: 0, lastActive: null, freezes: 0,
   equipped: { hat: null, top: null, face: null, acc: null, decor: 'plaine' },
   look: { gender: 'm', skin: 1, hair: 'court', hairColor: 2, eyes: 0 },
   owned: [],
