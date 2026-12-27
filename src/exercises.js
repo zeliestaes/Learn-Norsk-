@@ -31,7 +31,7 @@ const mk = {
   listen: (w, pool) => ({ type: 'listen', word: w, options: pickOptions(w, pool, 'no'), skill: 'listen', ids: [w.id] }),
   translateWord: (w) => ({ type: 'translate', prompt: w.fr, answer: w.no, hint: w.verb ? 'verbe' : '', skill: 'write', ids: [w.id] }),
   translateSent: (w) => ({ type: 'translate', prompt: w.ex_fr, answer: w.ex, sentence: true, skill: 'write', ids: [w.id] }),
-  dictWord: (w) => ({ type: 'dictation', text: w.no, mode: 'word', skill: 'listen', ids: [w.id] }),
+  dictWord: (w) => ({ type: 'dictation', text: w.no, fr: w.fr, mode: 'word', skill: 'listen', ids: [w.id] }),
   dictSent: (w) => ({ type: 'dictation', text: w.ex, fr: w.ex_fr, mode: 'sentence', skill: 'listen', ids: [w.id] }),
   order: (w, pool) => {
     const tokens = w.ex.split(' ');
@@ -454,7 +454,7 @@ R.dictation = (ex, el, api) => {
     hearRow(ex.text, true),
     input, keyRow(input),
   );
-  api.setCheck(() => { input.disabled = true; const r = typedCheck(input, ex.text); if (!r.ok && ex.fr) r.answer = `${ex.text} (${ex.fr})`; return r; });
+  api.setCheck(() => { input.disabled = true; const r = typedCheck(input, ex.text); if (ex.fr) r.fr = ex.fr; return r; });
 };
 
 R.order = (ex, el, api) => {
