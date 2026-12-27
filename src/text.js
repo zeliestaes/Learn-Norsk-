@@ -39,7 +39,7 @@ export function checkTyped(input, expected) {
     }
     const im = /^(en|ei|et) (.+)$/.exec(fi);
     if (im && im[1] !== art && lev(im[2], stem) <= tol(stem.length)) {
-      return { ok: false, note: 'Mauvais article : ', fix: true };
+      return { ok: true, note: 'Mauvais article, mais pas de point perdu : ', fix: true };
     }
   }
   if (lev(fi, fe) <= tol(fe.length)) return { ok: true, note: 'Petite faute de frappe : ', fix: true };

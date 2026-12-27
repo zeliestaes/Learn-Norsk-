@@ -109,9 +109,11 @@ export function runSession(app, opts) {
       feedback.replaceChildren(h('div', { class: 'feedback ' + (ok ? 'ok' : 'ko') },
         ok
           ? [h('b', null, res.skipped ? 'On passe à la suite.' : PRAISE[Math.floor(Math.random() * PRAISE.length)]),
-            res.fix ? h('span', null, res.note, h('span', { class: 'fix' }, res.answer)) : (res.note ? h('span', null, res.note) : null)]
+            res.fix ? h('span', null, res.note, h('span', { class: 'fix' }, res.answer)) : (res.note ? h('span', null, res.note) : null),
+            res.fr ? h('span', { class: 'muted', style: { display: 'block' } }, '🇫🇷 ' + res.fr) : null]
           : [h('b', null, res.note && res.fix ? res.note.replace(/ : $/, '') : 'Pas tout à fait…'),
             h('span', null, 'Bonne réponse : ', h('span', { class: 'fix' }, res.answer)),
+            res.fr ? h('span', { class: 'muted', style: { display: 'block' } }, '🇫🇷 ' + res.fr) : null,
             h('div', { class: 'muted', style: { fontSize: '.88rem' } }, 'Cet exercice reviendra à la fin.')]));
       btn.textContent = 'Continuer';
       btn.disabled = false;
